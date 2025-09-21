@@ -51,7 +51,7 @@
   },
   "6": {
     "inputs": {
-      "text": "Create a gibili of a man in forest cutting down tree",
+      "text": "%%PROMPT%%",
       "clip": [
         "4",
         1
